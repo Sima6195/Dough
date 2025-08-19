@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dough Lab - OOP App</title>
+
+    <link rel="stylesheet" href="/style.css">
+    <!-- Defer makes sure JavaScript runs after HTML is parsed/loaded -->
+    <script src="/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>🍞 Dough Lab - Learn OOP the Tasty Way</h1>
+        <p>
+            Create, knead, rest, stretch and bake dough while 
+            learning the pillars of OOP:
+            (Abstraction, Encapsulation, Inheritance, and Polymorphism).
+        </p>
+    </header>
+
+    <main>
+        <!-- Dough Creation Form -->
+        <section class="form-section">
+            <h2>Create a Dough</h2>
+
+            <label>
+                Name:
+                <input type="text" id="DoughName" style="background-color: rgb(180, 254, 254);">
+            </label>
+
+            <label>
+                Flour :
+                <select id="flourType" style="background-color: rgb(183, 254, 254);">
+                    <option value="White Bread"> White Bread</option>
+                    <option value="Whole Wheat">Whole Wheat</option>
+                    <option value="Pizza">Pizza</option>
+                </select>
+            </label>
+
+            <label>
+                Hydration (%):
+                <input type="number" id="Hydration" min="50" max="65" value="65" style="background-color: rgb(183, 253, 253);">
+            </label>
+
+            <label>
+                Dough Type:
+                <select id="DoughType" style="background-color: rgb(183, 252, 252);">
+                    <option value="BasicDough">Basic Dough</option>
+                    <option value="SourDough">Sourdough</option>
+                    <option value="PizzaDough">Pizza Dough</option>
+                </select>
+            </label>
+
+        </section>
+        <button id="createBtn" style="background-color: rgb(181, 244, 244);">Create Dough</button>
+        <!-- Dough Display Area -->
+
+        <section class="Dough-list">
+            <h2 id="little">Your Doughs</h2>
+            <ul id="doughContainer"></ul>
+        </section>
+
+        <!-- Polymorphism Demo -->
+        <section class="controls">
+            <button id="bakeAllBtn" style="background-color: rgb(181, 245, 245);">Bake All</button>
+            <div id="log"></div>
+        </section>
+    </main>
+</body>
+</html>
+
+
